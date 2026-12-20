@@ -8,7 +8,7 @@
   },
   "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
     "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "net": "2026-12-20T20:45:00Z",
+    "net": "2026-12-20T20:59:27Z",
     "sent": [
       "day"
     ]
@@ -30,6 +30,13 @@
   "9b9db235-8ffb-4569-b09b-0e852ad231a0": {
     "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
     "net": "2026-12-19T08:53:00Z",
+    "sent": [
+      "day"
+    ]
+  },
+  "b6d8c3ba-e676-4366-b3fe-5769486a91ce": {
+    "name": "Long March 8A | SatNet LEO Group TBD?",
+    "net": "2026-12-21T00:40:00Z",
     "sent": [
       "day"
     ]
