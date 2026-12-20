@@ -15,7 +15,7 @@
   },
   "82873f6f-dc68-46bd-a3cb-456a3871ed27": {
     "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "net": "2026-12-20T21:01:29Z",
+    "net": "2026-12-21T21:00:00Z",
     "sent": [
       "day"
     ]
@@ -30,6 +30,13 @@
   "b6d8c3ba-e676-4366-b3fe-5769486a91ce": {
     "name": "Long March 8A | SatNet LEO Group TBD?",
     "net": "2026-12-21T00:40:00Z",
+    "sent": [
+      "day"
+    ]
+  },
+  "ee7f3050-0123-4b3b-a7c7-514a9745f8fb": {
+    "name": "Kuaizhou 11 | Unknown Payload",
+    "net": "2026-12-21T18:35:00Z",
     "sent": [
       "day"
     ]
