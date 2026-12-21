@@ -1,10 +1,9 @@
 {
   "22e117bf-041c-49d5-9d09-7b180036e143": {
     "name": "Ariane 62 | Metop-SG B1",
-    "net": "2026-12-22T00:36:00Z",
-    "sent": [
-      "day"
-    ]
+    "net": "2026-12-23T00:36:00Z",
+    "rescheduled": true,
+    "sent": []
   },
   "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
     "name": "Falcon 9 Block 5 | Starlink Group 15-21",
