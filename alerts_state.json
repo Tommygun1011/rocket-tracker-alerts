@@ -15,7 +15,7 @@
   },
   "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
     "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "net": "2026-12-23T22:49:25Z",
+    "net": "2026-12-23T23:08:47Z",
     "sent": [
       "day"
     ]
@@ -23,20 +23,6 @@
   "599ba2df-7483-4b2f-a083-2b5ddc06e069": {
     "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
     "net": "2026-12-23T04:45:00Z",
-    "sent": [
-      "day"
-    ]
-  },
-  "82873f6f-dc68-46bd-a3cb-456a3871ed27": {
-    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "net": "2026-12-21T21:01:35Z",
-    "sent": [
-      "day"
-    ]
-  },
-  "ee7f3050-0123-4b3b-a7c7-514a9745f8fb": {
-    "name": "Kuaizhou 11 | Unknown Payload",
-    "net": "2026-12-21T18:35:00Z",
     "sent": [
       "day"
     ]
